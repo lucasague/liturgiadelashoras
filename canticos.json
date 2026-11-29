@@ -118,7 +118,8 @@
     "estate, señor, conmigo": "greg",
     "salmo 76: recuerdo del pasado glorioso de israel": "clasica",
     "1 samuel 2, 1-10: alegría de los humildes en dios": "arabe",
-    "salmo 96: gloria del señor, rey de justicia": "narnia"
+    "salmo 96: gloria del señor, rey de justicia": "narnia",
+    "hoy del tirano la furia": "greg"
   },
   "historialPorSalmo": {
     "hoy que sé que mi vida es un desierto,": [
@@ -373,6 +374,9 @@
     ],
     "salmo 96: gloria del señor, rey de justicia": [
       "narnia"
+    ],
+    "hoy del tirano la furia": [
+      "greg"
     ]
   },
   "dias": {
@@ -580,6 +584,12 @@
       "Tercer salmo": "rota"
     },
     "2026-11-29": {
+      "Primer salmo": "tatotaton",
+      "Segundo salmo": "rota",
+      "Tercer salmo": "ascendente"
+    },
+    "2026-11-30": {
+      "Himno": "greg",
       "Primer salmo": "tatotaton",
       "Segundo salmo": "rota",
       "Tercer salmo": "ascendente"
