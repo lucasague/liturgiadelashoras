@@ -14,11 +14,11 @@
       "capoOffset": 0
     },
     "Segundo salmo": {
-      "key": "epica",
+      "key": "arabe",
       "capoOffset": 0
     },
     "Tercer salmo": {
-      "key": "ascendente",
+      "key": "tatotaton",
       "capoOffset": 0
     },
     "Responsorio breve": {
@@ -601,7 +601,8 @@
       "Tercer salmo": "tatotaton"
     },
     "2026-12-02": {
-      "Himno": "greg"
+      "Himno": "greg",
+      "Segundo salmo": "arabe"
     }
   }
 }
