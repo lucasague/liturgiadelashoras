@@ -103,7 +103,7 @@
     "salmo 32: himno al poder y a la providencia de dios": "tatotaton",
     "buenos días, señor, a ti el primero": "greg",
     "salmo 35: depravación del malvado y bondad de dios": "clasica",
-    "judit 16, 2-3. 15-19: dios, creador del mundo y protector de su pueblo": "epica",
+    "judit 16, 2-3. 15-19: dios, creador del mundo y protector de su pueblo": "arabe",
     "salmo 46: el señor es rey de todas las cosas": "ascendente",
     "comienzan los relojes": "greg",
     "salmo 56: oración matutina de un afligido": "tatotaton",
@@ -328,7 +328,8 @@
       "clasica"
     ],
     "judit 16, 2-3. 15-19: dios, creador del mundo y protector de su pueblo": [
-      "epica"
+      "epica",
+      "arabe"
     ],
     "salmo 46: el señor es rey de todas las cosas": [
       "ascendente"
@@ -603,7 +604,8 @@
     "2026-12-02": {
       "Himno": "greg",
       "Segundo salmo": "arabe",
-      "Tercer salmo": "ascendente"
+      "Tercer salmo": "ascendente",
+      "Primer salmo": "clasica"
     }
   }
 }
