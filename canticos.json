@@ -608,7 +608,10 @@
       "Primer salmo": "clasica"
     },
     "2026-12-04": {
-      "Himno": "desc"
+      "Himno": "desc",
+      "Primer salmo": "tatotaton",
+      "Segundo salmo": "epica",
+      "Tercer salmo": "arabe"
     }
   }
 }
