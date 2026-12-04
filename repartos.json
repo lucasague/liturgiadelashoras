@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04T11:41:35.925Z",
+  "actualizado": "2026-12-04T11:41:43.850Z",
   "repartos": {
     "4|bendito sea el senor dios de israel\nporque ha visitado y redimido a su pueblo\nsuscitandonos una fuerza de salvacion\nen la casa de david su siervo\nsegun lo habia predicho desde antiguo\npor boca de sus santos profetas": {
       "layout": {
@@ -270,6 +270,27 @@
         ]
       },
       "t": 1796384494776
+    },
+    "4|pero soplo tu aliento y los cubrio el mar\nse hundieron como plomo en las aguas formidables": {
+      "layout": {
+        "lines": [
+          "Pero sopló tu aliento, | y los cubrió el mar,",
+          "se hundieron como plomo en las aguas formidables."
+        ],
+        "passes": [
+          [
+            [
+              "1",
+              1
+            ],
+            [
+              "4",
+              1
+            ]
+          ]
+        ]
+      },
+      "t": 1796384502139
     }
   }
 }
