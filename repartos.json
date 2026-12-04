@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04T11:41:02.250Z",
+  "actualizado": "2026-12-04T11:41:08.312Z",
   "repartos": {
     "4|bendito sea el senor dios de israel\nporque ha visitado y redimido a su pueblo\nsuscitandonos una fuerza de salvacion\nen la casa de david su siervo\nsegun lo habia predicho desde antiguo\npor boca de sus santos profetas": {
       "layout": {
@@ -202,7 +202,7 @@
       "layout": {
         "lines": [
           "Los carros del Faraón | los lanzó al mar,",
-          "ahogó en el mar Rojo a sus mejores capitanes."
+          "ahogó en el mar Rojo | a sus mejores capitanes."
         ],
         "passes": [
           [
@@ -217,7 +217,7 @@
           ]
         ]
       },
-      "t": 1796384460529
+      "t": 1796384466521
     }
   }
 }
