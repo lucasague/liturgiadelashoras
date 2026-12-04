@@ -119,7 +119,8 @@
     "salmo 76: recuerdo del pasado glorioso de israel": "clasica",
     "1 samuel 2, 1-10: alegría de los humildes en dios": "arabe",
     "salmo 96: gloria del señor, rey de justicia": "narnia",
-    "hoy del tirano la furia": "greg"
+    "hoy del tirano la furia": "greg",
+    "ruega por nosotros,": "greg"
   },
   "historialPorSalmo": {
     "hoy que sé que mi vida es un desierto,": [
@@ -378,6 +379,9 @@
     ],
     "hoy del tirano la furia": [
       "greg"
+    ],
+    "ruega por nosotros,": [
+      "greg"
     ]
   },
   "dias": {
@@ -614,7 +618,10 @@
       "Tercer salmo": "arabe"
     },
     "2026-12-05": {
-      "Himno": "greg"
+      "Himno": "greg",
+      "Primer salmo": "tatotaton",
+      "Segundo salmo": "epica",
+      "Tercer salmo": "rota"
     }
   }
 }
