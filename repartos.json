@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04T11:41:25.191Z",
+  "actualizado": "2026-12-04T11:41:35.925Z",
   "repartos": {
     "4|bendito sea el senor dios de israel\nporque ha visitado y redimido a su pueblo\nsuscitandonos una fuerza de salvacion\nen la casa de david su siervo\nsegun lo habia predicho desde antiguo\npor boca de sus santos profetas": {
       "layout": {
@@ -244,6 +244,32 @@
         ]
       },
       "t": 1796384484416
+    },
+    "4|decia el enemigo los perseguire y alcanzare\nrepartire el botin se saciara mi codicia\nempunare la espada los agarrara mi mano": {
+      "layout": {
+        "lines": [
+          "Decía el enemigo: | \"Los perseguiré y alcanzaré,",
+          "repartiré el botín, se saciará mi codicia,",
+          "empuñaré la espada, los agarrará mi mano.\""
+        ],
+        "passes": [
+          [
+            [
+              "1",
+              1
+            ],
+            [
+              "2",
+              1
+            ],
+            [
+              "4",
+              1
+            ]
+          ]
+        ]
+      },
+      "t": 1796384494776
     }
   }
 }
