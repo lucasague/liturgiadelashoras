@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04T11:41:08.312Z",
+  "actualizado": "2026-12-04T11:41:25.191Z",
   "repartos": {
     "4|bendito sea el senor dios de israel\nporque ha visitado y redimido a su pueblo\nsuscitandonos una fuerza de salvacion\nen la casa de david su siervo\nsegun lo habia predicho desde antiguo\npor boca de sus santos profetas": {
       "layout": {
@@ -218,6 +218,32 @@
         ]
       },
       "t": 1796384466521
+    },
+    "4|al soplo de tu nariz se amontonaron las aguas\nlas corrientes se alzaron como un dique\nlas olas se cuajaron en el mar": {
+      "layout": {
+        "lines": [
+          "Al soplo de tu nariz, | se amontonaron las aguas,",
+          "las corrientes se alzaron como un dique,",
+          "las olas se cuajaron en el mar."
+        ],
+        "passes": [
+          [
+            [
+              "1",
+              1
+            ],
+            [
+              "2",
+              1
+            ],
+            [
+              "4",
+              1
+            ]
+          ]
+        ]
+      },
+      "t": 1796384484416
     }
   }
 }
