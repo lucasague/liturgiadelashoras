@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04T11:41:55.225Z",
+  "actualizado": "2026-12-04T11:42:11.486Z",
   "repartos": {
     "4|bendito sea el senor dios de israel\nporque ha visitado y redimido a su pueblo\nsuscitandonos una fuerza de salvacion\nen la casa de david su siervo\nsegun lo habia predicho desde antiguo\npor boca de sus santos profetas": {
       "layout": {
@@ -317,6 +317,32 @@
         ]
       },
       "t": 1796384514608
+    },
+    "4|extendiste tu diestra se los trago la tierra\nguiaste con misericordia a tu pueblo rescatado\nlos llevaste con tu poder hasta tu santa morada": {
+      "layout": {
+        "lines": [
+          "Extendiste tu diestra: se los tragó la tierra;",
+          "guiaste con misericordia a tu pueblo rescatado,",
+          "los llevaste con tu poder | hasta tu santa morada."
+        ],
+        "passes": [
+          [
+            [
+              "1",
+              1
+            ],
+            [
+              "2",
+              1
+            ],
+            [
+              "4",
+              1
+            ]
+          ]
+        ]
+      },
+      "t": 1796384530845
     }
   }
 }
