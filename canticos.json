@@ -120,7 +120,10 @@
     "1 samuel 2, 1-10: alegría de los humildes en dios": "arabe",
     "salmo 96: gloria del señor, rey de justicia": "narnia",
     "hoy del tirano la furia": "greg",
-    "ruega por nosotros,": "greg"
+    "ruega por nosotros,": "greg",
+    "salmo 117: himno de acción de gracias después de la victoria": "clasica",
+    "daniel 3, 52-57: que la creación entera alabe al señor": "tatitaton",
+    "salmo 150: alabad al señor": "rota"
   },
   "historialPorSalmo": {
     "hoy que sé que mi vida es un desierto,": [
@@ -382,6 +385,15 @@
     ],
     "ruega por nosotros,": [
       "greg"
+    ],
+    "salmo 117: himno de acción de gracias después de la victoria": [
+      "clasica"
+    ],
+    "daniel 3, 52-57: que la creación entera alabe al señor": [
+      "tatitaton"
+    ],
+    "salmo 150: alabad al señor": [
+      "rota"
     ]
   },
   "dias": {
@@ -626,7 +638,8 @@
     "2026-12-06": {
       "Himno": "desc",
       "Primer salmo": "clasica",
-      "Segundo salmo": "tatitaton"
+      "Segundo salmo": "tatitaton",
+      "Tercer salmo": "rota"
     }
   }
 }
