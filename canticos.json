@@ -1,23 +1,6 @@
 {
-  "fecha": "2026-12-04",
-  "selecciones": {
-    "Himno": {
-      "key": "desc",
-      "capoOffset": 0
-    },
-    "Primer salmo": {
-      "key": "tatotaton",
-      "capoOffset": 0
-    },
-    "Segundo salmo": {
-      "key": "epica",
-      "capoOffset": 0
-    },
-    "Tercer salmo": {
-      "key": "arabe",
-      "capoOffset": 0
-    }
-  },
+  "fecha": "2026-12-06",
+  "selecciones": {},
   "misaCanciones": {},
   "porSalmo": {
     "hoy que sé que mi vida es un desierto,": "greg",
