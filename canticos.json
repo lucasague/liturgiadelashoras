@@ -10,7 +10,7 @@
       "capoOffset": 0
     },
     "Primer salmo": {
-      "key": "tatitaton",
+      "key": "clasica",
       "capoOffset": 0
     },
     "Segundo salmo": {
@@ -625,7 +625,7 @@
     },
     "2026-12-06": {
       "Himno": "desc",
-      "Primer salmo": "tatitaton"
+      "Primer salmo": "clasica"
     }
   }
 }
