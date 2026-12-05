@@ -10,7 +10,7 @@
       "capoOffset": 0
     },
     "Primer salmo": {
-      "key": "tatotaton",
+      "key": "narnia",
       "capoOffset": 0
     },
     "Segundo salmo": {
@@ -624,7 +624,8 @@
       "Tercer salmo": "rota"
     },
     "2026-12-06": {
-      "Himno": "desc"
+      "Himno": "desc",
+      "Primer salmo": "narnia"
     }
   }
 }
