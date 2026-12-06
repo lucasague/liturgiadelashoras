@@ -6,7 +6,7 @@
       "capoOffset": 0
     },
     "Himno": {
-      "key": "greg",
+      "key": "desc",
       "capoOffset": 0
     },
     "Primer salmo": {
@@ -640,6 +640,9 @@
       "Primer salmo": "clasica",
       "Segundo salmo": "tatitaton",
       "Tercer salmo": "rota"
+    },
+    "2026-12-07": {
+      "Himno": "desc"
     }
   }
 }
