@@ -123,7 +123,8 @@
     "ruega por nosotros,": "greg",
     "salmo 117: himno de acción de gracias después de la victoria": "clasica",
     "daniel 3, 52-57: que la creación entera alabe al señor": "tatitaton",
-    "salmo 150: alabad al señor": "rota"
+    "salmo 150: alabad al señor": "rota",
+    "experiencia de dios fue vuestra ciencia,": "desc"
   },
   "historialPorSalmo": {
     "hoy que sé que mi vida es un desierto,": [
@@ -394,6 +395,9 @@
     ],
     "salmo 150: alabad al señor": [
       "rota"
+    ],
+    "experiencia de dios fue vuestra ciencia,": [
+      "desc"
     ]
   },
   "dias": {
@@ -642,7 +646,10 @@
       "Tercer salmo": "rota"
     },
     "2026-12-07": {
-      "Himno": "desc"
+      "Himno": "desc",
+      "Primer salmo": "tatotaton",
+      "Segundo salmo": "epica",
+      "Tercer salmo": "narnia"
     }
   }
 }
