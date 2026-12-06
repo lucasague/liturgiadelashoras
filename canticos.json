@@ -23,15 +23,15 @@
     },
     "Responsorio breve": {
       "key": "responsorio",
-      "capoOffset": -1
+      "capoOffset": 0
     },
     "Cántico de Zacarías": {
       "key": "zacarias",
-      "capoOffset": -1
+      "capoOffset": 0
     },
     "Padrenuestro": {
       "key": "padrenuestro",
-      "capoOffset": -1
+      "capoOffset": 0
     }
   },
   "misaCanciones": {},
