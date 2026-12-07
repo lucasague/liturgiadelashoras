@@ -124,7 +124,8 @@
     "salmo 117: himno de acción de gracias después de la victoria": "clasica",
     "daniel 3, 52-57: que la creación entera alabe al señor": "tatitaton",
     "salmo 150: alabad al señor": "rota",
-    "experiencia de dios fue vuestra ciencia,": "desc"
+    "experiencia de dios fue vuestra ciencia,": "desc",
+    "ninguno del ser humano": "desc"
   },
   "historialPorSalmo": {
     "hoy que sé que mi vida es un desierto,": [
@@ -398,6 +399,9 @@
     ],
     "experiencia de dios fue vuestra ciencia,": [
       "desc"
+    ],
+    "ninguno del ser humano": [
+      "desc"
     ]
   },
   "dias": {
@@ -650,6 +654,12 @@
       "Primer salmo": "tatotaton",
       "Segundo salmo": "epica",
       "Tercer salmo": "narnia"
+    },
+    "2026-12-08": {
+      "Himno": "desc",
+      "Primer salmo": "tatotaton",
+      "Segundo salmo": "rota",
+      "Tercer salmo": "ascendente"
     }
   }
 }
