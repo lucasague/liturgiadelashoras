@@ -125,7 +125,8 @@
     "daniel 3, 52-57: que la creación entera alabe al señor": "tatitaton",
     "salmo 150: alabad al señor": "rota",
     "experiencia de dios fue vuestra ciencia,": "desc",
-    "ninguno del ser humano": "desc"
+    "ninguno del ser humano": "desc",
+    "preparemos los caminos": "greg"
   },
   "historialPorSalmo": {
     "hoy que sé que mi vida es un desierto,": [
@@ -402,6 +403,9 @@
     ],
     "ninguno del ser humano": [
       "desc"
+    ],
+    "preparemos los caminos": [
+      "greg"
     ]
   },
   "dias": {
@@ -662,7 +666,11 @@
       "Tercer salmo": "ascendente"
     },
     "2026-12-09": {
-      "Himno:opcion": "1"
+      "Himno:opcion": "1",
+      "Himno": "greg",
+      "Primer salmo": "clasica",
+      "Segundo salmo": "arabe",
+      "Tercer salmo": "narnia"
     }
   }
 }
