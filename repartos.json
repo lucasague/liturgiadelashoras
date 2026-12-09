@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09T11:37:09.546Z",
+  "actualizado": "2026-12-09T11:37:14.043Z",
   "repartos": {
     "4|bendito sea el senor dios de israel\nporque ha visitado y redimido a su pueblo\nsuscitandonos una fuerza de salvacion\nen la casa de david su siervo\nsegun lo habia predicho desde antiguo\npor boca de sus santos profetas": {
       "layout": {
@@ -350,7 +350,7 @@
           "Tañed para el Señor, que hizo proezas,",
           "anunciadlas a toda la tierra;",
           "gritad jubilosos, habitantes de Sion:",
-          "\"Qué grande es en medio de ti",
+          "=\"Qué grande es en medio de ti",
           "el Santo de Israel.\"»"
         ],
         "passes": [
@@ -369,12 +369,16 @@
             ],
             [
               "4",
-              2
+              1
+            ],
+            [
+              "4",
+              1
             ]
           ]
         ]
       },
-      "t": 1796816227326
+      "t": 1796816233001
     }
   }
 }
