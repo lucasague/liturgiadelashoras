@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09T11:37:22.601Z",
+  "actualizado": "2026-12-09T11:37:28.393Z",
   "repartos": {
     "4|bendito sea el senor dios de israel\nporque ha visitado y redimido a su pueblo\nsuscitandonos una fuerza de salvacion\nen la casa de david su siervo\nsegun lo habia predicho desde antiguo\npor boca de sus santos profetas": {
       "layout": {
@@ -369,16 +369,12 @@
             ],
             [
               "4",
-              1
-            ],
-            [
-              "4",
-              1
+              2
             ]
           ]
         ]
       },
-      "t": 1796816241015
+      "t": 1796816245798
     }
   }
 }
