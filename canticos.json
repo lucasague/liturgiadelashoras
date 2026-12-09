@@ -126,7 +126,8 @@
     "salmo 150: alabad al señor": "rota",
     "experiencia de dios fue vuestra ciencia,": "desc",
     "ninguno del ser humano": "desc",
-    "preparemos los caminos": "greg"
+    "preparemos los caminos": "greg",
+    "de luz nueva se viste la tierra,": "desc"
   },
   "historialPorSalmo": {
     "hoy que sé que mi vida es un desierto,": [
@@ -406,6 +407,9 @@
     ],
     "preparemos los caminos": [
       "greg"
+    ],
+    "de luz nueva se viste la tierra,": [
+      "desc"
     ]
   },
   "dias": {
@@ -673,7 +677,10 @@
       "Tercer salmo": "narnia"
     },
     "2026-12-10": {
-      "Himno": "desc"
+      "Himno": "desc",
+      "Primer salmo": "clasica",
+      "Segundo salmo": "epica",
+      "Tercer salmo": "rota"
     }
   }
 }
