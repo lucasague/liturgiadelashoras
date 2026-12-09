@@ -677,10 +677,10 @@
       "Tercer salmo": "narnia"
     },
     "2026-12-10": {
-      "Himno": "desc",
       "Primer salmo": "clasica",
       "Segundo salmo": "epica",
-      "Tercer salmo": "rota"
+      "Tercer salmo": "rota",
+      "Himno:opcion": "0"
     }
   }
 }
