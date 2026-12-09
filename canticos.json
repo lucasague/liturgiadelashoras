@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-09",
+  "fecha": "2026-12-10",
   "selecciones": {
     "Invocación inicial": {
       "key": "invocacion",
@@ -14,11 +14,11 @@
       "capoOffset": 0
     },
     "Segundo salmo": {
-      "key": "arabe",
+      "key": "epica",
       "capoOffset": 0
     },
     "Tercer salmo": {
-      "key": "narnia",
+      "key": "rota",
       "capoOffset": 0
     },
     "Responsorio breve": {
