@@ -683,7 +683,11 @@
       "Himno:opcion": "0"
     },
     "2026-12-11": {
-      "Himno:opcion": "1"
+      "Himno:opcion": "1",
+      "Himno": "greg",
+      "Primer salmo": "tatotaton",
+      "Segundo salmo": "epica",
+      "Tercer salmo": "narnia"
     }
   }
 }
