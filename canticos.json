@@ -18,7 +18,7 @@
       "capoOffset": 0
     },
     "Tercer salmo": {
-      "key": "tatitaton",
+      "key": "arabe",
       "capoOffset": 0
     },
     "Responsorio breve": {
@@ -697,7 +697,7 @@
     },
     "2026-12-13": {
       "Primer salmo": "clasica",
-      "Tercer salmo": "tatitaton"
+      "Tercer salmo": "arabe"
     }
   }
 }
