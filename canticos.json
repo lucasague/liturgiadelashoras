@@ -127,7 +127,9 @@
     "experiencia de dios fue vuestra ciencia,": "desc",
     "ninguno del ser humano": "desc",
     "preparemos los caminos": "greg",
-    "de luz nueva se viste la tierra,": "desc"
+    "de luz nueva se viste la tierra,": "desc",
+    "salmo 92: gloria del dios creador": "clasica",
+    "salmo 148: alabanza del dios creador": "arabe"
   },
   "historialPorSalmo": {
     "hoy que sé que mi vida es un desierto,": [
@@ -410,6 +412,12 @@
     ],
     "de luz nueva se viste la tierra,": [
       "desc"
+    ],
+    "salmo 92: gloria del dios creador": [
+      "clasica"
+    ],
+    "salmo 148: alabanza del dios creador": [
+      "arabe"
     ]
   },
   "dias": {
@@ -697,7 +705,9 @@
     },
     "2026-12-13": {
       "Primer salmo": "clasica",
-      "Tercer salmo": "arabe"
+      "Tercer salmo": "arabe",
+      "Himno": "desc",
+      "Segundo salmo": "rota"
     }
   }
 }
