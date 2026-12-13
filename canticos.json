@@ -10,7 +10,7 @@
       "capoOffset": 0
     },
     "Primer salmo": {
-      "key": "tatotaton",
+      "key": "tatitaton",
       "capoOffset": 0
     },
     "Segundo salmo": {
@@ -18,7 +18,7 @@
       "capoOffset": 0
     },
     "Tercer salmo": {
-      "key": "tatitaton",
+      "key": "clasica",
       "capoOffset": 0
     },
     "Responsorio breve": {
@@ -694,6 +694,9 @@
       "Primer salmo": "tatotaton",
       "Segundo salmo": "epica",
       "Tercer salmo": "rota"
+    },
+    "2026-12-13": {
+      "Primer salmo": "tatitaton"
     }
   }
 }
