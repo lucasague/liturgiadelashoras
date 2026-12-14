@@ -710,7 +710,11 @@
       "Segundo salmo": "rota"
     },
     "2026-12-15": {
-      "Himno:opcion": "1"
+      "Himno:opcion": "1",
+      "Himno": "greg",
+      "Primer salmo": "tatotaton",
+      "Segundo salmo": "arabe",
+      "Tercer salmo": "epica"
     }
   }
 }
