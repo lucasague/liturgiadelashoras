@@ -129,7 +129,8 @@
     "preparemos los caminos": "greg",
     "de luz nueva se viste la tierra,": "desc",
     "salmo 92: gloria del dios creador": "clasica",
-    "salmo 148: alabanza del dios creador": "arabe"
+    "salmo 148: alabanza del dios creador": "arabe",
+    "ya muy cercano, emmanuel,": "desc"
   },
   "historialPorSalmo": {
     "hoy que sé que mi vida es un desierto,": [
@@ -418,6 +419,9 @@
     ],
     "salmo 148: alabanza del dios creador": [
       "arabe"
+    ],
+    "ya muy cercano, emmanuel,": [
+      "desc"
     ]
   },
   "dias": {
@@ -723,7 +727,11 @@
       "Tercer salmo": "ascendente"
     },
     "2026-12-17": {
-      "Himno:opcion": "0"
+      "Himno:opcion": "0",
+      "Himno": "desc",
+      "Primer salmo": "tatotaton",
+      "Segundo salmo": "arabe",
+      "Tercer salmo": "epica"
     }
   }
 }
