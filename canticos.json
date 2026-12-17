@@ -6,7 +6,7 @@
       "capoOffset": 0
     },
     "Himno": {
-      "key": "desc",
+      "key": "greg",
       "capoOffset": 0
     },
     "Primer salmo": {
@@ -734,7 +734,8 @@
       "Tercer salmo": "epica"
     },
     "2026-12-18": {
-      "Himno:opcion": "1"
+      "Himno:opcion": "1",
+      "Himno": "greg"
     }
   }
 }
