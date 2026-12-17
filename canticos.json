@@ -130,7 +130,8 @@
     "de luz nueva se viste la tierra,": "desc",
     "salmo 92: gloria del dios creador": "clasica",
     "salmo 148: alabanza del dios creador": "arabe",
-    "ya muy cercano, emmanuel,": "desc"
+    "ya muy cercano, emmanuel,": "desc",
+    "¡cielos, lloved vuestra justicia!": "greg"
   },
   "historialPorSalmo": {
     "hoy que sé que mi vida es un desierto,": [
@@ -422,6 +423,9 @@
     ],
     "ya muy cercano, emmanuel,": [
       "desc"
+    ],
+    "¡cielos, lloved vuestra justicia!": [
+      "greg"
     ]
   },
   "dias": {
@@ -735,7 +739,10 @@
     },
     "2026-12-18": {
       "Himno:opcion": "1",
-      "Himno": "greg"
+      "Himno": "greg",
+      "Primer salmo": "tatotaton",
+      "Segundo salmo": "epica",
+      "Tercer salmo": "ascendente"
     }
   }
 }
