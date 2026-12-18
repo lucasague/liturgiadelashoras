@@ -743,6 +743,12 @@
       "Primer salmo": "tatotaton",
       "Segundo salmo": "epica",
       "Tercer salmo": "ascendente"
+    },
+    "2026-12-19": {
+      "Himno": "desc",
+      "Primer salmo": "clasica",
+      "Segundo salmo": "epica",
+      "Tercer salmo": "rota"
     }
   }
 }
