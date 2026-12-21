@@ -757,7 +757,11 @@
       "Tercer salmo": "rota"
     },
     "2026-12-21": {
-      "Himno:opcion": "1"
+      "Himno:opcion": "1",
+      "Himno": "greg",
+      "Primer salmo": "tatotaton",
+      "Segundo salmo": "narnia",
+      "Tercer salmo": "rota"
     }
   }
 }
