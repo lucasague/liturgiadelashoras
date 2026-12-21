@@ -18,7 +18,7 @@
       "capoOffset": 0
     },
     "Tercer salmo": {
-      "key": "arabe",
+      "key": "rota",
       "capoOffset": 0
     },
     "Responsorio breve": {
@@ -761,6 +761,9 @@
       "Himno": "greg",
       "Primer salmo": "tatotaton",
       "Segundo salmo": "narnia",
+      "Tercer salmo": "rota"
+    },
+    "2026-12-22": {
       "Tercer salmo": "rota"
     }
   }
