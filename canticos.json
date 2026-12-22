@@ -132,7 +132,10 @@
     "salmo 148: alabanza del dios creador": "arabe",
     "ya muy cercano, emmanuel,": "desc",
     "¡cielos, lloved vuestra justicia!": "greg",
-    "jeremías 14, 17-21: lamentación del pueblo en tiempo de hambre y de guerra": "narnia"
+    "jeremías 14, 17-21: lamentación del pueblo en tiempo de hambre y de guerra": "narnia",
+    "salmo 89: baje a nosotros la bondad del señor": "clasica",
+    "isaías 42, 10-16: cántico nuevo al dios vencedor y salvador": "ascendente",
+    "salmo 134-i: himno a dios, realizador de maravillas": "rota"
   },
   "historialPorSalmo": {
     "hoy que sé que mi vida es un desierto,": [
@@ -431,6 +434,15 @@
     ],
     "jeremías 14, 17-21: lamentación del pueblo en tiempo de hambre y de guerra": [
       "narnia"
+    ],
+    "salmo 89: baje a nosotros la bondad del señor": [
+      "clasica"
+    ],
+    "isaías 42, 10-16: cántico nuevo al dios vencedor y salvador": [
+      "ascendente"
+    ],
+    "salmo 134-i: himno a dios, realizador de maravillas": [
+      "rota"
     ]
   },
   "dias": {
@@ -777,7 +789,9 @@
     "2026-12-23": {
       "Himno:opcion": "1",
       "Primer salmo": "clasica",
-      "Segundo salmo": "ascendente"
+      "Segundo salmo": "ascendente",
+      "Himno": "greg",
+      "Tercer salmo": "rota"
     }
   }
 }
