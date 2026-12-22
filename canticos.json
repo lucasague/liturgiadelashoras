@@ -1,36 +1,20 @@
 {
-  "fecha": "2026-12-23",
+  "fecha": "2026-12-22",
   "selecciones": {
-    "Invocación inicial": {
-      "key": "invocacion",
-      "capoOffset": 0
-    },
-    "Himno": {
-      "key": "greg",
-      "capoOffset": 0
-    },
-    "Primer salmo": {
-      "key": "clasica",
-      "capoOffset": 0
-    },
-    "Segundo salmo": {
-      "key": "ascendente",
-      "capoOffset": 0
-    },
     "Tercer salmo": {
       "key": "rota",
       "capoOffset": 0
     },
-    "Responsorio breve": {
-      "key": "responsorio",
+    "Himno": {
+      "key": "desc",
       "capoOffset": 0
     },
-    "Cántico de Zacarías": {
-      "key": "zacarias",
+    "Primer salmo": {
+      "key": "tatotaton",
       "capoOffset": 0
     },
-    "Padrenuestro": {
-      "key": "padrenuestro",
+    "Segundo salmo": {
+      "key": "narnia",
       "capoOffset": 0
     }
   },
