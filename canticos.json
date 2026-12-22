@@ -10,7 +10,7 @@
       "capoOffset": 0
     },
     "Primer salmo": {
-      "key": "tatotaton",
+      "key": "clasica",
       "capoOffset": 0
     },
     "Segundo salmo": {
@@ -775,7 +775,8 @@
       "Segundo salmo": "narnia"
     },
     "2026-12-23": {
-      "Himno:opcion": "1"
+      "Himno:opcion": "1",
+      "Primer salmo": "clasica"
     }
   }
 }
