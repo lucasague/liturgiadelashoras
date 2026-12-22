@@ -14,7 +14,7 @@
       "capoOffset": 0
     },
     "Segundo salmo": {
-      "key": "narnia",
+      "key": "ascendente",
       "capoOffset": 0
     },
     "Tercer salmo": {
@@ -776,7 +776,8 @@
     },
     "2026-12-23": {
       "Himno:opcion": "1",
-      "Primer salmo": "clasica"
+      "Primer salmo": "clasica",
+      "Segundo salmo": "ascendente"
     }
   }
 }
