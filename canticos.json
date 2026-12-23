@@ -135,7 +135,8 @@
     "jeremías 14, 17-21: lamentación del pueblo en tiempo de hambre y de guerra": "narnia",
     "salmo 89: baje a nosotros la bondad del señor": "clasica",
     "isaías 42, 10-16: cántico nuevo al dios vencedor y salvador": "ascendente",
-    "salmo 134-i: himno a dios, realizador de maravillas": "rota"
+    "salmo 134-i: himno a dios, realizador de maravillas": "rota",
+    "hermanos, dios ha nacido": "greg"
   },
   "historialPorSalmo": {
     "hoy que sé que mi vida es un desierto,": [
@@ -443,6 +444,9 @@
     ],
     "salmo 134-i: himno a dios, realizador de maravillas": [
       "rota"
+    ],
+    "hermanos, dios ha nacido": [
+      "greg"
     ]
   },
   "dias": {
@@ -800,7 +804,10 @@
       "Tercer salmo": "ascendente"
     },
     "2026-12-25": {
-      "Himno": "greg"
+      "Himno": "greg",
+      "Primer salmo": "tatotaton",
+      "Segundo salmo": "rota",
+      "Tercer salmo": "ascendente"
     }
   }
 }
