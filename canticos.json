@@ -792,6 +792,12 @@
       "Segundo salmo": "ascendente",
       "Himno": "greg",
       "Tercer salmo": "rota"
+    },
+    "2026-12-24": {
+      "Himno": "desc",
+      "Primer salmo": "tatotaton",
+      "Segundo salmo": "epica",
+      "Tercer salmo": "ascendente"
     }
   }
 }
