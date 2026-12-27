@@ -137,7 +137,8 @@
     "isaías 42, 10-16: cántico nuevo al dios vencedor y salvador": "ascendente",
     "salmo 134-i: himno a dios, realizador de maravillas": "rota",
     "hermanos, dios ha nacido": "greg",
-    "mirad qué aposentadores": "desc"
+    "mirad qué aposentadores": "desc",
+    "tanto al tirano le place": "desc"
   },
   "historialPorSalmo": {
     "hoy que sé que mi vida es un desierto,": [
@@ -450,6 +451,9 @@
       "greg"
     ],
     "mirad qué aposentadores": [
+      "desc"
+    ],
+    "tanto al tirano le place": [
       "desc"
     ]
   },
@@ -820,6 +824,12 @@
       "Tercer salmo": "ascendente"
     },
     "2026-12-27": {
+      "Himno": "desc",
+      "Primer salmo": "tatotaton",
+      "Segundo salmo": "rota",
+      "Tercer salmo": "ascendente"
+    },
+    "2026-12-28": {
       "Himno": "desc",
       "Primer salmo": "tatotaton",
       "Segundo salmo": "rota",
