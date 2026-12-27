@@ -136,7 +136,8 @@
     "salmo 89: baje a nosotros la bondad del señor": "clasica",
     "isaías 42, 10-16: cántico nuevo al dios vencedor y salvador": "ascendente",
     "salmo 134-i: himno a dios, realizador de maravillas": "rota",
-    "hermanos, dios ha nacido": "greg"
+    "hermanos, dios ha nacido": "greg",
+    "mirad qué aposentadores": "desc"
   },
   "historialPorSalmo": {
     "hoy que sé que mi vida es un desierto,": [
@@ -447,6 +448,9 @@
     ],
     "hermanos, dios ha nacido": [
       "greg"
+    ],
+    "mirad qué aposentadores": [
+      "desc"
     ]
   },
   "dias": {
@@ -816,7 +820,10 @@
       "Tercer salmo": "ascendente"
     },
     "2026-12-27": {
-      "Himno": "desc"
+      "Himno": "desc",
+      "Primer salmo": "tatotaton",
+      "Segundo salmo": "rota",
+      "Tercer salmo": "ascendente"
     }
   }
 }
