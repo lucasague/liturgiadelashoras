@@ -138,7 +138,8 @@
     "salmo 134-i: himno a dios, realizador de maravillas": "rota",
     "hermanos, dios ha nacido": "greg",
     "mirad qué aposentadores": "desc",
-    "tanto al tirano le place": "desc"
+    "tanto al tirano le place": "desc",
+    "eres niño y has amor:": "greg"
   },
   "historialPorSalmo": {
     "hoy que sé que mi vida es un desierto,": [
@@ -455,6 +456,9 @@
     ],
     "tanto al tirano le place": [
       "desc"
+    ],
+    "eres niño y has amor:": [
+      "greg"
     ]
   },
   "dias": {
@@ -836,7 +840,10 @@
       "Tercer salmo": "ascendente"
     },
     "2026-12-29": {
-      "Himno": "greg"
+      "Himno": "greg",
+      "Primer salmo": "tatotaton",
+      "Segundo salmo": "rota",
+      "Tercer salmo": "ascendente"
     }
   }
 }
