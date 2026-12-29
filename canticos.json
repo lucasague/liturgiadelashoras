@@ -139,7 +139,8 @@
     "hermanos, dios ha nacido": "greg",
     "mirad qué aposentadores": "desc",
     "tanto al tirano le place": "desc",
-    "eres niño y has amor:": "greg"
+    "eres niño y has amor:": "greg",
+    "decid a la noche clara": "greg"
   },
   "historialPorSalmo": {
     "hoy que sé que mi vida es un desierto,": [
@@ -458,6 +459,9 @@
       "desc"
     ],
     "eres niño y has amor:": [
+      "greg"
+    ],
+    "decid a la noche clara": [
       "greg"
     ]
   },
@@ -840,6 +844,12 @@
       "Tercer salmo": "ascendente"
     },
     "2026-12-29": {
+      "Himno": "greg",
+      "Primer salmo": "tatotaton",
+      "Segundo salmo": "rota",
+      "Tercer salmo": "ascendente"
+    },
+    "2026-12-30": {
       "Himno": "greg",
       "Primer salmo": "tatotaton",
       "Segundo salmo": "rota",
