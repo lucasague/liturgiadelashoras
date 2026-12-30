@@ -140,7 +140,8 @@
     "mirad qué aposentadores": "desc",
     "tanto al tirano le place": "desc",
     "eres niño y has amor:": "greg",
-    "decid a la noche clara": "greg"
+    "decid a la noche clara": "greg",
+    "entonad los aires ": "greg"
   },
   "historialPorSalmo": {
     "hoy que sé que mi vida es un desierto,": [
@@ -462,6 +463,9 @@
       "greg"
     ],
     "decid a la noche clara": [
+      "greg"
+    ],
+    "entonad los aires ": [
       "greg"
     ]
   },
@@ -850,6 +854,12 @@
       "Tercer salmo": "ascendente"
     },
     "2026-12-30": {
+      "Himno": "greg",
+      "Primer salmo": "tatotaton",
+      "Segundo salmo": "rota",
+      "Tercer salmo": "ascendente"
+    },
+    "2026-12-31": {
       "Himno": "greg",
       "Primer salmo": "tatotaton",
       "Segundo salmo": "rota",
