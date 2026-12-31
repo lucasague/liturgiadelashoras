@@ -140,7 +140,7 @@
     "mirad qué aposentadores": "desc",
     "tanto al tirano le place": "desc",
     "eres niño y has amor:": "greg",
-    "decid a la noche clara": "greg",
+    "decid a la noche clara": "desc",
     "entonad los aires ": "greg"
   },
   "historialPorSalmo": {
@@ -463,7 +463,8 @@
       "greg"
     ],
     "decid a la noche clara": [
-      "greg"
+      "greg",
+      "desc"
     ],
     "entonad los aires ": [
       "greg"
@@ -866,7 +867,10 @@
       "Tercer salmo": "ascendente"
     },
     "2027-01-01": {
-      "Himno": "desc"
+      "Himno": "desc",
+      "Primer salmo": "tatotaton",
+      "Segundo salmo": "rota",
+      "Tercer salmo": "ascendente"
     }
   }
 }
