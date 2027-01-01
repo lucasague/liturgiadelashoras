@@ -77,7 +77,7 @@
     "al filo de los gallos,": "greg",
     "salmo 118, 145-152: xix (coph)": "tatotaton",
     "sabiduría 9, 1-6. 9-11: dame, señor, la sabiduría": "narnia",
-    "salmo 116: invitación universal a la alabanza divina": "rota",
+    "salmo 116: invitación universal a la alabanza divina": "clasica",
     "piedra angular y fundamento es cristo": "desc",
     "salmo 100: propósitos de un príncipe justo": "tatotaton",
     "daniel 3, 26-29. 34-41: oración de azarías en el horno": "epica",
@@ -113,7 +113,7 @@
     "isaías 45, 15-26: que los pueblos todos se conviertan al señor": "epica",
     "salmo 99: alegría de los que entran en el templo": "rota",
     "la niña maría": "greg",
-    "exodo 15, 1-4. 8-13. 17-18: himno a dios, después de la victoria del mar rojo": "epica",
+    "exodo 15, 1-4. 8-13. 17-18: himno a dios, después de la victoria del mar rojo": "rota",
     "oh jesucristo, redentor de todos,": "desc",
     "estate, señor, conmigo": "greg",
     "salmo 76: recuerdo del pasado glorioso de israel": "clasica",
@@ -272,7 +272,8 @@
       "narnia"
     ],
     "salmo 116: invitación universal a la alabanza divina": [
-      "rota"
+      "rota",
+      "clasica"
     ],
     "piedra angular y fundamento es cristo": [
       "desc"
@@ -382,7 +383,8 @@
       "greg"
     ],
     "exodo 15, 1-4. 8-13. 17-18: himno a dios, después de la victoria del mar rojo": [
-      "epica"
+      "epica",
+      "rota"
     ],
     "oh jesucristo, redentor de todos,": [
       "desc"
@@ -874,7 +876,9 @@
     },
     "2027-01-02": {
       "Segundo salmo": "rota",
-      "Tercer salmo": "clasica"
+      "Tercer salmo": "clasica",
+      "Himno": "desc",
+      "Primer salmo": "tatotaton"
     }
   }
 }
