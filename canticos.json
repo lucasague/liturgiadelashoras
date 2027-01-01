@@ -14,11 +14,11 @@
       "capoOffset": -1
     },
     "Segundo salmo": {
-      "key": "arabe",
+      "key": "rota",
       "capoOffset": -1
     },
     "Tercer salmo": {
-      "key": "rota",
+      "key": "tatitaton",
       "capoOffset": -1
     },
     "Responsorio breve": {
@@ -873,7 +873,7 @@
       "Tercer salmo": "ascendente"
     },
     "2027-01-02": {
-      "Segundo salmo": "arabe"
+      "Segundo salmo": "rota"
     }
   }
 }
