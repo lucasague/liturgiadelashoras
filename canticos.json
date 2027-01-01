@@ -14,7 +14,7 @@
       "capoOffset": -1
     },
     "Segundo salmo": {
-      "key": "epica",
+      "key": "tatitaton",
       "capoOffset": -1
     },
     "Tercer salmo": {
@@ -871,6 +871,9 @@
       "Primer salmo": "tatotaton",
       "Segundo salmo": "rota",
       "Tercer salmo": "ascendente"
+    },
+    "2027-01-02": {
+      "Segundo salmo": "tatitaton"
     }
   }
 }
