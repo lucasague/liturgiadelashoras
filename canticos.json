@@ -14,7 +14,7 @@
       "capoOffset": -1
     },
     "Segundo salmo": {
-      "key": "tatitaton",
+      "key": "arabe",
       "capoOffset": -1
     },
     "Tercer salmo": {
@@ -873,7 +873,7 @@
       "Tercer salmo": "ascendente"
     },
     "2027-01-02": {
-      "Segundo salmo": "tatitaton"
+      "Segundo salmo": "arabe"
     }
   }
 }
