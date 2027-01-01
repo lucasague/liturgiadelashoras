@@ -18,7 +18,7 @@
       "capoOffset": -1
     },
     "Tercer salmo": {
-      "key": "tatitaton",
+      "key": "clasica",
       "capoOffset": -1
     },
     "Responsorio breve": {
@@ -873,7 +873,8 @@
       "Tercer salmo": "ascendente"
     },
     "2027-01-02": {
-      "Segundo salmo": "rota"
+      "Segundo salmo": "rota",
+      "Tercer salmo": "clasica"
     }
   }
 }
